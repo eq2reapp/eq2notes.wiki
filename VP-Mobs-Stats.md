@@ -6,3 +6,9 @@
 
 ### Nexona
 ![image](https://user-images.githubusercontent.com/93482228/188339443-6ab6deaa-cef4-4e26-aac3-3f0c676f8fdf.png)
+
+## Wing 2
+![image](https://user-images.githubusercontent.com/93482228/188523115-54995aac-8d86-460e-b484-54c79b6a85ae.png)
+
+### Taskmaster Nichok
+![image](https://user-images.githubusercontent.com/93482228/188523096-054f01e3-cb3b-4494-b524-bf93a3968ee8.png)

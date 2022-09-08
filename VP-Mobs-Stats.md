@@ -12,3 +12,9 @@
 
 ### Taskmaster Nichok
 ![image](https://user-images.githubusercontent.com/93482228/188523096-054f01e3-cb3b-4494-b524-bf93a3968ee8.png)
+
+## Wing 3
+![image](https://user-images.githubusercontent.com/93482228/189009214-ef35c814-6c15-4419-a997-c86eaa5fafdb.png)
+
+### Travenro the Skygazer
+![image](https://user-images.githubusercontent.com/93482228/189009183-a47178e8-6b43-4a37-afc7-51f8a53cdb54.png)

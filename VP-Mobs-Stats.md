@@ -18,3 +18,8 @@
 
 ### Travenro the Skygazer
 ![image](https://user-images.githubusercontent.com/93482228/189009183-a47178e8-6b43-4a37-afc7-51f8a53cdb54.png)
+
+## Trakonon's Lair
+![image](https://user-images.githubusercontent.com/93482228/189557888-d20d7a51-7d97-49f7-b371-fbf120e94316.png)
+
+![image](https://user-images.githubusercontent.com/93482228/189557861-93ecea47-2019-49b6-9532-63e3bc55531d.png)

@@ -20,7 +20,8 @@
 ![image](https://user-images.githubusercontent.com/93482228/188523096-054f01e3-cb3b-4494-b524-bf93a3968ee8.png)
 
 ### Milyex Vioren
-![image](https://user-images.githubusercontent.com/93482228/189792148-55ea5785-976e-4dab-9041-2f5791220197.png)
+![image](https://user-images.githubusercontent.com/93482228/189792209-9a5b7a37-4807-4d6b-990c-a456d65960b6.png)
+
 
 ## Wing 3
 ![image](https://user-images.githubusercontent.com/93482228/189009214-ef35c814-6c15-4419-a997-c86eaa5fafdb.png)

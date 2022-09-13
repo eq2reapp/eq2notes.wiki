@@ -10,6 +10,9 @@
 ### Elder Ekron
 ![image](https://user-images.githubusercontent.com/93482228/189784108-bb239cba-6946-4f64-82c6-e3fd67a1e10b.png)
 
+### Druushk
+![image](https://user-images.githubusercontent.com/93482228/189785921-7c34e212-79ac-40d1-b46c-a30d16b039e7.png)
+
 ## Wing 2
 ![image](https://user-images.githubusercontent.com/93482228/188523115-54995aac-8d86-460e-b484-54c79b6a85ae.png)
 

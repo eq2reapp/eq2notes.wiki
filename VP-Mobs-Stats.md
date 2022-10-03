@@ -22,6 +22,13 @@
 ### Milyex Vioren
 ![image](https://user-images.githubusercontent.com/93482228/189792253-3c532df1-c12d-4204-83b5-d75fb937bad8.png)
 
+### Qunard Ashenclaw
+
+### Hoshkar
+![image](https://user-images.githubusercontent.com/93482228/193486465-d4b85f82-aa16-422c-85e3-a236cb092ef6.png)
+
+### Xygoz
+
 ## Wing 3
 ![image](https://user-images.githubusercontent.com/93482228/189009214-ef35c814-6c15-4419-a997-c86eaa5fafdb.png)
 

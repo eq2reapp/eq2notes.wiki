@@ -2,7 +2,7 @@
 
 ### Amatheon
 
-![image](https://user-images.githubusercontent.com/93482228/213354392-4ea0dcc9-7aa1-42a9-8daf-3ca565ea34c4.png)
+![image](https://user-images.githubusercontent.com/93482228/213354507-2ccd65f0-797e-4070-acfb-c51d2904390b.png)
 
 ## Raj'Dur Plateaus: The Hunt
 

@@ -13,3 +13,10 @@
 - Same as the H2 version, except more incoming damage and more mob health
 - Dispel all 4 adds on pull (if the tank drags them down the little slope, you can break the line of sight and force the adds to group up closer together)
 - Block or interrupt detriments. Kirat casts a stun, which should be mage cured from the healer if the healer is incapable of avoiding it temselves
+
+### Ahuttam the Sword
+
+
+### Nenmioseh the Night's Eye
+- Summons Eye of the Hunter or Eye of the Harvest. Scout/Fighter HO for hunter, and Mage/Priest for harvest
+- Don't cure arcane

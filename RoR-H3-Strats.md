@@ -15,7 +15,8 @@
 - Block or interrupt detriments. Kirat casts a stun, which should be mage cured from the healer if the healer is incapable of avoiding it temselves
 
 ### Ahuttam the Sword
-
+- When the group gets cursed, hit an HO to switch the named with his mount, then cure, and HO again to switch back to named
+- When elemental det hits the group, back away to cure it
 
 ### Nenmioseh the Night's Eye
 - Summons Eye of the Hunter or Eye of the Harvest. Scout/Fighter HO for hunter, and Mage/Priest for harvest

@@ -19,4 +19,4 @@
 ### Avenging Desert Spectre
 
 ## (T3)
-![image](https://user-images.githubusercontent.com/93482228/219265248-434b2c0f-7178-4710-a839-80e3a2e79786.png)
+![image](https://user-images.githubusercontent.com/93482228/219265325-b3e9ee7b-76af-4325-8f42-a8e1f2c7fb8a.png)

@@ -17,3 +17,6 @@
 ### Raj'Dur Leader Mamu
 
 ### Avenging Desert Spectre
+
+## (T3)
+![image](https://user-images.githubusercontent.com/93482228/219265248-434b2c0f-7178-4710-a839-80e3a2e79786.png)
